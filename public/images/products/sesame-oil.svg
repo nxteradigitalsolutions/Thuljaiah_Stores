@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" rx="28" fill="#FFFBEB"/>
+  <circle cx="300" cy="300" r="200" fill="#FDE68A"/>
+  <rect x="245" y="135" width="110" height="45" rx="10" fill="#78350F"/>
+  <path d="M235 180H365L385 245V435C385 452 371 465 355 465H245C229 465 215 452 215 435V245L235 180Z" fill="#D97706"/>
+  <rect x="235" y="275" width="130" height="115" rx="12" fill="#FFFBEB"/>
+  <text x="300" y="340" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#92400E">SESAME OIL</text>
+</svg>

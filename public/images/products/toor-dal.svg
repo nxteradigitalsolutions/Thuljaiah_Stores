@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" rx="28" fill="#FEFCE8"/>
+  <circle cx="300" cy="300" r="200" fill="#FEF08A"/>
+  <rect x="185" y="145" width="230" height="310" rx="28" fill="#B45309"/>
+  <rect x="210" y="210" width="180" height="145" rx="16" fill="#FFFBEB"/>
+  <circle cx="270" cy="275" r="20" fill="#F59E0B"/>
+  <circle cx="325" cy="285" r="22" fill="#D97706"/>
+  <text x="300" y="408" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#FEF3C7">UNPOLISHED TOOR DAL</text>
+</svg>

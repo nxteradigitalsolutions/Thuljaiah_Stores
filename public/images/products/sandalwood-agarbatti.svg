@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" rx="28" fill="#FEF3C7"/>
+  <circle cx="300" cy="300" r="200" fill="#FDE68A"/>
+  <rect x="225" y="135" width="150" height="330" rx="16" fill="#7C2D12"/>
+  <rect x="245" y="190" width="110" height="180" rx="10" fill="#FFFBEB"/>
+  <path d="M300 220C318 248 326 270 326 286C326 301 314 312 300 312C286 312 274 301 274 286C274 270 282 248 300 220Z" fill="#D97706"/>
+  <text x="300" y="346" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#7C2D12">SANDALWOOD</text>
+</svg>

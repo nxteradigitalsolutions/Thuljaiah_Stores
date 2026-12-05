@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" fill="none">
+  <rect width="600" height="600" rx="28" fill="#ECFDF5"/>
+  <circle cx="300" cy="300" r="200" fill="#D1FAE5"/>
+  <rect x="200" y="190" width="200" height="255" rx="26" fill="#065F46"/>
+  <rect x="225" y="145" width="150" height="45" rx="10" fill="#064E3B"/>
+  <rect x="225" y="250" width="150" height="125" rx="14" fill="#ECFDF5"/>
+  <path d="M300 340C300 295 330 265 355 265C350 305 330 330 300 340Z" fill="#059669"/>
+  <text x="300" y="410" text-anchor="middle" font-family="sans-serif" font-size="16" font-weight="700" fill="#D1FAE5">ASHWAGANDHA</text>
+</svg>
