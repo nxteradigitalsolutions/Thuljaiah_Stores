@@ -2,12 +2,13 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { PackageCheck, User } from 'lucide-react';
+import { Camera, PackageCheck, User } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const accountLinks = [
   { href: '/account', label: 'Profile & Addresses', icon: User },
   { href: '/account/orders', label: 'Order History', icon: PackageCheck },
+  { href: '/account/lists', label: 'Scanned Lists', icon: Camera },
 ];
 
 export function AccountNav() {

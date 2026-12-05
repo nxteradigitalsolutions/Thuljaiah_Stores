@@ -16,3 +16,13 @@ export function formatInrFromPaise(paise: number): string {
 
   return `${sign}₹${formattedRupees}.${String(remPaise).padStart(2, '0')}`;
 }
+
+export function paiseToRupeesInput(paise: number): string {
+  const safe = Number.isFinite(paise) ? Math.max(0, Math.round(paise)) : 0;
+  return safe % 100 === 0 ? String(safe / 100) : (safe / 100).toFixed(2);
+}
+
+export function rupeesToPaise(rupees: number): number {
+  if (!Number.isFinite(rupees) || rupees <= 0) return 0;
+  return Math.round(rupees * 100);
+}

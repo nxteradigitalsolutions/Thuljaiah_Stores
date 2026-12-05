@@ -6,6 +6,7 @@ import { usePathname } from 'next/navigation';
 import {
   BarChart3,
   Boxes,
+  ClipboardList,
   ExternalLink,
   FolderTree,
   LayoutDashboard,
@@ -34,6 +35,7 @@ import { signOutAction } from '@/modules/auth/actions';
 const adminNavItems = [
   { href: '/admin', label: 'Overview', icon: LayoutDashboard, exact: true },
   { href: '/admin/orders', label: 'Orders', icon: ShoppingBag, exact: false },
+  { href: '/admin/list-orders', label: 'List Orders', icon: ClipboardList, exact: false },
   { href: '/admin/products', label: 'Products', icon: Package, exact: false },
   {
     href: '/admin/categories',

@@ -95,6 +95,11 @@ export function StorefrontFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/scan-list" className="transition-colors hover:text-primary">
+                  Scan / Upload List
+                </Link>
+              </li>
+              <li>
                 <Link href="/account/orders" className="transition-colors hover:text-primary">
                   Track Orders
                 </Link>

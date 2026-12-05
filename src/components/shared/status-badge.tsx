@@ -66,6 +66,22 @@ const STATUS_STYLES: Record<string, { label: string; className: string }> = {
     label: 'Processed',
     className: 'border-transparent bg-success-container text-on-success-container',
   },
+  submitted: {
+    label: 'Submitted',
+    className: 'border-transparent bg-warning-container text-on-warning-container',
+  },
+  reviewing: {
+    label: 'Reviewing List',
+    className: 'border-transparent bg-info-container text-on-info-container',
+  },
+  quoted: {
+    label: 'Quote Ready',
+    className: 'border-transparent bg-marigold-tint text-secondary-accent',
+  },
+  dispatched: {
+    label: 'Dispatched',
+    className: 'border-transparent bg-indigo-tint text-primary',
+  },
 };
 
 export function StatusBadge({ status }: { status: string }) {

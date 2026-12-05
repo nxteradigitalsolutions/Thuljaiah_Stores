@@ -161,6 +161,13 @@ export function HeaderActions({
                   {category.name}
                 </Link>
               ))}
+              <Link
+                href="/scan-list"
+                onClick={() => setMobileOpen(false)}
+                className="block rounded-md px-2 py-2 text-sm font-semibold text-secondary-accent hover:bg-marigold-tint"
+              >
+                Scan / Upload Shopping List
+              </Link>
             </nav>
 
             <nav
@@ -192,6 +199,13 @@ export function HeaderActions({
                     className="block rounded-md px-2 py-2 text-sm text-foreground hover:bg-secondary"
                   >
                     Order History
+                  </Link>
+                  <Link
+                    href="/account/lists"
+                    onClick={() => setMobileOpen(false)}
+                    className="block rounded-md px-2 py-2 text-sm text-foreground hover:bg-secondary"
+                  >
+                    My Scanned Lists
                   </Link>
                   {authUser.isAdmin && (
                     <Link

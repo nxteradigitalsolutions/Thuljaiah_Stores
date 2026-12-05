@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
+import { Camera } from 'lucide-react';
 import { STORE_CATEGORIES } from '@/data/storefront-catalog';
 import { STORE_THEME } from '@/lib/theme';
 import { cn } from '@/lib/utils';
@@ -60,6 +61,19 @@ export function StorefrontCategoryNav() {
             </Link>
           );
         })}
+
+        <Link
+          href="/scan-list"
+          className={cn(
+            'ml-auto inline-flex shrink-0 items-center gap-1.5 rounded-full border px-4 py-1.5 font-semibold transition-colors',
+            pathname === '/scan-list'
+              ? 'border-saffron-glow bg-saffron-glow text-foreground shadow-sm'
+              : 'border-saffron-glow/55 bg-marigold-tint text-secondary-accent hover:bg-saffron-glow/25',
+          )}
+        >
+          <Camera className="size-3.5" />
+          <span>Scan List</span>
+        </Link>
       </div>
     </nav>
   );

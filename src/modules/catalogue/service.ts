@@ -4,6 +4,7 @@ import { unstable_cache } from 'next/cache';
 import { STORE_PRODUCTS } from '@/data/storefront-catalog';
 import { CACHE_TAGS, revalidateCatalogTags } from '@/lib/cache';
 import { ConflictError, NotFoundError, ValidationError } from '@/lib/errors';
+import { extensionFromMime, optimizeUploadedImage } from '@/lib/image-optimizer';
 import { createAdminClient } from '@/lib/supabase/admin';
 import {
   createPublicClient,
@@ -529,54 +530,6 @@ export async function saveProductVariant(
   };
 }
 
-function extensionFromMime(mime: string): string {
-  if (mime === 'image/png') return 'png';
-  if (mime === 'image/webp') return 'webp';
-  return 'jpg';
-}
-
-async function optimizeProductImage(
-  fileBytes: Uint8Array,
-  mimeType: string,
-): Promise<{ bytes: Uint8Array; mimeType: string }> {
-  try {
-    const { default: sharp } = await import('sharp');
-    const base = sharp(Buffer.from(fileBytes)).rotate().resize({
-      width: 1200,
-      height: 1200,
-      fit: 'inside',
-      withoutEnlargement: true,
-    });
-
-    let targetMime = mimeType;
-    let outputBuffer: Buffer;
-
-    if (mimeType === 'image/webp') {
-      outputBuffer = await base.webp({ quality: 82 }).toBuffer();
-    } else if (mimeType === 'image/png') {
-      if (fileBytes.byteLength > 150 * 1024) {
-        targetMime = 'image/webp';
-        outputBuffer = await base.webp({ quality: 82 }).toBuffer();
-      } else {
-        outputBuffer = await base
-          .png({ compressionLevel: 9, palette: true })
-          .toBuffer();
-      }
-    } else {
-      targetMime = 'image/jpeg';
-      outputBuffer = await base.jpeg({ quality: 82, mozjpeg: true }).toBuffer();
-    }
-
-    if (outputBuffer.byteLength > 0 && outputBuffer.byteLength < fileBytes.byteLength) {
-      return { bytes: new Uint8Array(outputBuffer), mimeType: targetMime };
-    }
-  } catch {
-    // Fall back to original bytes if image decoding fails (e.g. unit-test buffers).
-  }
-
-  return { bytes: fileBytes, mimeType };
-}
-
 export async function uploadProductImage(
   params: {
     productId: string;
@@ -610,7 +563,7 @@ export async function uploadProductImage(
     );
   }
 
-  const optimized = await optimizeProductImage(
+  const optimized = await optimizeUploadedImage(
     params.fileBytes,
     parsedMeta.data.mimeType,
   );

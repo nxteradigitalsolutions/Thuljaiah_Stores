@@ -141,7 +141,7 @@ export default async function StorefrontHomePage() {
                 asChild
                 className="h-12 rounded-full border-border bg-card px-6 font-semibold text-primary shadow-sm transition-all hover:-translate-y-0.5 hover:border-saffron-glow hover:bg-marigold-tint hover:text-secondary-accent"
               >
-                <Link href="/categories/puja-items">Explore Puja Items</Link>
+                <Link href="/scan-list">Scan / Upload List</Link>
               </Button>
             </div>
           </div>
